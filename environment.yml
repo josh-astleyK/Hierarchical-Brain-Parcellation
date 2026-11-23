@@ -1,0 +1,12 @@
+name: hier-parc
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - conda-forge::nibabel>=3.2
+  - conda-forge::scipy>=1.10
+  - conda-forge::numpy>=1.24,<2
+  - pip:
+    # CPU only; for a CUDA GPU install torch from https://pytorch.org/get-started/locally/ instead
+    - torch>=2.1
+    - monai>=1.3

@@ -1,0 +1,20 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+.env
+.venv
+env/
+venv/
+
+# outputs
+results/
+*.nii.gz
+
+# scratch / IDE
+.DS_Store
+.idea/
+.vscode/
+*.swp
