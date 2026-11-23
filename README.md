@@ -40,6 +40,8 @@ The model file (`models/hierarchical_umamba.pt`) is stored with Git LFS. After c
 git lfs pull
 ```
 
+Or download `hierarchical_umamba.pt` from the [Releases](../../releases) page and place it in `models/`.
+
 ## Usage
 
 ```bash
