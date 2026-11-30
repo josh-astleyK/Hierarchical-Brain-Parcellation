@@ -4,37 +4,37 @@ label_id,label,l2_id,l2,l1_id,l1,l0_id,l0
 2,Non-Ventricular-CSF,24,Midline / Non-Ventricular CSF,1,Cerebrospinal fluid,2,Midline / Unpaired
 3,3rd-Ventricle,24,Midline / Non-Ventricular CSF,1,Cerebrospinal fluid,2,Midline / Unpaired
 4,5th-Ventricle,24,Midline / Non-Ventricular CSF,1,Cerebrospinal fluid,2,Midline / Unpaired
-5,Right-Accumbens-Area,10,Right Striatum,3,Deep grey matter,0,Right Hemisphere
-6,Left-Accumbens-Area,11,Left Striatum,3,Deep grey matter,1,Left Hemisphere
-7,Right-Amygdala,28,Right Amygdala,3,Deep grey matter,0,Right Hemisphere
-8,Left-Amygdala,29,Left Amygdala,3,Deep grey matter,1,Left Hemisphere
+5,Right-Accumbens-Area,10,Right Striatum,3,Deep and medial temporal grey matter,0,Right Hemisphere
+6,Left-Accumbens-Area,11,Left Striatum,3,Deep and medial temporal grey matter,1,Left Hemisphere
+7,Right-Amygdala,28,Right Amygdala,3,Deep and medial temporal grey matter,0,Right Hemisphere
+8,Left-Amygdala,29,Left Amygdala,3,Deep and medial temporal grey matter,1,Left Hemisphere
 9,Pons,21,Brainstem,5,Brainstem,2,Midline / Unpaired
-10,Right-Caudate,10,Right Striatum,3,Deep grey matter,0,Right Hemisphere
-11,Left-Caudate,11,Left Striatum,3,Deep grey matter,1,Left Hemisphere
+10,Right-Caudate,10,Right Striatum,3,Deep and medial temporal grey matter,0,Right Hemisphere
+11,Left-Caudate,11,Left Striatum,3,Deep and medial temporal grey matter,1,Left Hemisphere
 12,Right-Cerebellum-Exterior,18,Right Cerebellum,4,Cerebellum,0,Right Hemisphere
 13,Left-Cerebellum-Exterior,19,Left Cerebellum,4,Cerebellum,1,Left Hemisphere
 14,3rd-Ventricle-(Posterior-part),24,Midline / Non-Ventricular CSF,1,Cerebrospinal fluid,2,Midline / Unpaired
-15,Right-Hippocampus,26,Right Hippocampal Complex,3,Deep grey matter,0,Right Hemisphere
-16,Left-Hippocampus,27,Left Hippocampal Complex,3,Deep grey matter,1,Left Hemisphere
+15,Right-Hippocampus,26,Right Hippocampal Complex,3,Deep and medial temporal grey matter,0,Right Hemisphere
+16,Left-Hippocampus,27,Left Hippocampal Complex,3,Deep and medial temporal grey matter,1,Left Hemisphere
 17,Right-Inf-Lat-Vent,22,Right Ventricular System,1,Cerebrospinal fluid,0,Right Hemisphere
 18,Left-Inf-Lat-Vent,23,Left Ventricular System,1,Cerebrospinal fluid,1,Left Hemisphere
 19,Right-Lateral-Ventricle,22,Right Ventricular System,1,Cerebrospinal fluid,0,Right Hemisphere
 20,Left-Lateral-Ventricle,23,Left Ventricular System,1,Cerebrospinal fluid,1,Left Hemisphere
-21,Right-Pallidum,12,Right Pallidum,3,Deep grey matter,0,Right Hemisphere
-22,Left-Pallidum,13,Left Pallidum,3,Deep grey matter,1,Left Hemisphere
-23,Right-Putamen,10,Right Striatum,3,Deep grey matter,0,Right Hemisphere
-24,Left-Putamen,11,Left Striatum,3,Deep grey matter,1,Left Hemisphere
-25,Right-Thalamus-Proper,14,Right Thalamus / Diencephalon,3,Deep grey matter,0,Right Hemisphere
-26,Left-Thalamus-Proper,15,Left Thalamus / Diencephalon,3,Deep grey matter,1,Left Hemisphere
-27,Right-Ventral-DC,14,Right Thalamus / Diencephalon,3,Deep grey matter,0,Right Hemisphere
-28,Left-Ventral-DC,15,Left Thalamus / Diencephalon,3,Deep grey matter,1,Left Hemisphere
+21,Right-Pallidum,12,Right Pallidum,3,Deep and medial temporal grey matter,0,Right Hemisphere
+22,Left-Pallidum,13,Left Pallidum,3,Deep and medial temporal grey matter,1,Left Hemisphere
+23,Right-Putamen,10,Right Striatum,3,Deep and medial temporal grey matter,0,Right Hemisphere
+24,Left-Putamen,11,Left Striatum,3,Deep and medial temporal grey matter,1,Left Hemisphere
+25,Right-Thalamus-Proper,14,Right Thalamus / Diencephalon,3,Deep and medial temporal grey matter,0,Right Hemisphere
+26,Left-Thalamus-Proper,15,Left Thalamus / Diencephalon,3,Deep and medial temporal grey matter,1,Left Hemisphere
+27,Right-Ventral-DC,14,Right Thalamus / Diencephalon,3,Deep and medial temporal grey matter,0,Right Hemisphere
+28,Left-Ventral-DC,15,Left Thalamus / Diencephalon,3,Deep and medial temporal grey matter,1,Left Hemisphere
 29,Cerebellar-Vermal-Lobules-I-V,20,Cerebellar Vermis,4,Cerebellum,2,Midline / Unpaired
-30,Left-Basal-Forebrain,17,Left Basal Forebrain Complex,3,Deep grey matter,1,Left Hemisphere
-31,Right-Basal-Forebrain,16,Right Basal Forebrain Complex,3,Deep grey matter,0,Right Hemisphere
+30,Left-Basal-Forebrain,17,Left Basal Forebrain Complex,3,Deep and medial temporal grey matter,1,Left Hemisphere
+31,Right-Basal-Forebrain,16,Right Basal Forebrain Complex,3,Deep and medial temporal grey matter,0,Right Hemisphere
 32,Right-Temporal-White-Matter,4,Right Temporal Cortex,2,Neocortex,0,Right Hemisphere
 33,Left-Temporal-White-Matter,5,Left Temporal Cortex,2,Neocortex,1,Left Hemisphere
-34,Right-Claustrum,16,Right Basal Forebrain Complex,3,Deep grey matter,0,Right Hemisphere
-35,Left-Claustrum,17,Left Basal Forebrain Complex,3,Deep grey matter,1,Left Hemisphere
+34,Right-Claustrum,16,Right Basal Forebrain Complex,3,Deep and medial temporal grey matter,0,Right Hemisphere
+35,Left-Claustrum,17,Left Basal Forebrain Complex,3,Deep and medial temporal grey matter,1,Left Hemisphere
 36,Right-Anterior-Cingulate-Gyrus,0,Right Frontal Cortex,2,Neocortex,0,Right Hemisphere
 37,Left-Anterior-Cingulate-Gyrus,1,Left Frontal Cortex,2,Neocortex,1,Left Hemisphere
 38,Right-Anterior-Insula,8,Right Insular Cortex,2,Neocortex,0,Right Hemisphere
@@ -45,12 +45,12 @@ label_id,label,l2_id,l2,l1_id,l1,l0_id,l0
 43,Left-Angular-Gyrus,3,Left Parietal Cortex,2,Neocortex,1,Left Hemisphere
 44,Right-calcarine-Cortex,6,Right Occipital Cortex,2,Neocortex,0,Right Hemisphere
 45,Left-calcarine-Cortex,7,Left Occipital Cortex,2,Neocortex,1,Left Hemisphere
-46,Right-Central-Operculum,2,Right Parietal Cortex,2,Neocortex,0,Right Hemisphere
-47,Left-Central-Operculum,3,Left Parietal Cortex,2,Neocortex,1,Left Hemisphere
+46,Right-Central-Operculum,0,Right Frontal Cortex,2,Neocortex,0,Right Hemisphere
+47,Left-Central-Operculum,1,Left Frontal Cortex,2,Neocortex,1,Left Hemisphere
 48,Right-Cuneus,6,Right Occipital Cortex,2,Neocortex,0,Right Hemisphere
 49,Left-Cuneus,7,Left Occipital Cortex,2,Neocortex,1,Left Hemisphere
-50,Right-Entorhinal-area,26,Right Hippocampal Complex,3,Deep grey matter,0,Right Hemisphere
-51,Left-Entorhinal-area,27,Left Hippocampal Complex,3,Deep grey matter,1,Left Hemisphere
+50,Right-Entorhinal-area,26,Right Hippocampal Complex,3,Deep and medial temporal grey matter,0,Right Hemisphere
+51,Left-Entorhinal-area,27,Left Hippocampal Complex,3,Deep and medial temporal grey matter,1,Left Hemisphere
 52,Right-Frontal-Operculum,0,Right Frontal Cortex,2,Neocortex,0,Right Hemisphere
 53,Left-Frontal-Operculum,1,Left Frontal Cortex,2,Neocortex,1,Left Hemisphere
 54,Right-Frontal-Pole,0,Right Frontal Cortex,2,Neocortex,0,Right Hemisphere
@@ -87,8 +87,8 @@ label_id,label,l2_id,l2,l1_id,l1,l0_id,l0
 85,Left-Middle-Temporal-Gyrus,5,Left Temporal Cortex,2,Neocortex,1,Left Hemisphere
 86,Right-Occipital-Pole,6,Right Occipital Cortex,2,Neocortex,0,Right Hemisphere
 87,Left-Occipital-Pole,7,Left Occipital Cortex,2,Neocortex,1,Left Hemisphere
-88,Right-Occipital-Fusiform-Gyrus,4,Right Temporal Cortex,2,Neocortex,0,Right Hemisphere
-89,Left-Occipital-Fusiform-Gyrus,5,Left Temporal Cortex,2,Neocortex,1,Left Hemisphere
+88,Right-Occipital-Fusiform-Gyrus,6,Right Occipital Cortex,2,Neocortex,0,Right Hemisphere
+89,Left-Occipital-Fusiform-Gyrus,7,Left Occipital Cortex,2,Neocortex,1,Left Hemisphere
 90,Right-Opercular-part-of-the-Inferior-Frontal-Gyrus,0,Right Frontal Cortex,2,Neocortex,0,Right Hemisphere
 91,Left-Opercular-part-of-the-Inferior-Frontal-Gyrus,1,Left Frontal Cortex,2,Neocortex,1,Left Hemisphere
 92,Right-Orbital-part-of-the-Inferior-Frontal-Gyrus,0,Right Frontal Cortex,2,Neocortex,0,Right Hemisphere
@@ -97,8 +97,8 @@ label_id,label,l2_id,l2,l1_id,l1,l0_id,l0
 95,Left-Posterior-Cingulate-Gyrus,3,Left Parietal Cortex,2,Neocortex,1,Left Hemisphere
 96,Right-PreCuneus,2,Right Parietal Cortex,2,Neocortex,0,Right Hemisphere
 97,Left-PreCuneus,3,Left Parietal Cortex,2,Neocortex,1,Left Hemisphere
-98,Right-Parahippocampal-Gyrus,26,Right Hippocampal Complex,3,Deep grey matter,0,Right Hemisphere
-99,Left-Parahippocampal-Gyrus,27,Left Hippocampal Complex,3,Deep grey matter,1,Left Hemisphere
+98,Right-Parahippocampal-Gyrus,26,Right Hippocampal Complex,3,Deep and medial temporal grey matter,0,Right Hemisphere
+99,Left-Parahippocampal-Gyrus,27,Left Hippocampal Complex,3,Deep and medial temporal grey matter,1,Left Hemisphere
 100,Right-Posterior-Insula,8,Right Insular Cortex,2,Neocortex,0,Right Hemisphere
 101,Left-Posterior-Insula,9,Left Insular Cortex,2,Neocortex,1,Left Hemisphere
 102,Right-Parietal-Operculum,2,Right Parietal Cortex,2,Neocortex,0,Right Hemisphere
@@ -113,8 +113,8 @@ label_id,label,l2_id,l2,l1_id,l1,l0_id,l0
 111,Left-PreCentral-Gyrus,1,Left Frontal Cortex,2,Neocortex,1,Left Hemisphere
 112,Right-Planum-Temporale,4,Right Temporal Cortex,2,Neocortex,0,Right Hemisphere
 113,Left-Planum-Temporale,5,Left Temporal Cortex,2,Neocortex,1,Left Hemisphere
-114,Right-Subcallosal-area,30,Right Subcallosal Area,3,Deep grey matter,0,Right Hemisphere
-115,Left-Subcallosal-area,31,Left Subcallosal Area,3,Deep grey matter,1,Left Hemisphere
+114,Right-Subcallosal-area,30,Right Subcallosal Area,3,Deep and medial temporal grey matter,0,Right Hemisphere
+115,Left-Subcallosal-area,31,Left Subcallosal Area,3,Deep and medial temporal grey matter,1,Left Hemisphere
 116,Right-Superior-Frontal-Gyrus,0,Right Frontal Cortex,2,Neocortex,0,Right Hemisphere
 117,Left-Superior-Frontal-Gyrus,1,Left Frontal Cortex,2,Neocortex,1,Left Hemisphere
 118,Right-Supplementary-Motor-Cortex,0,Right Frontal Cortex,2,Neocortex,0,Right Hemisphere
