@@ -18,8 +18,8 @@ def main():
     device = torch.device("cuda" if args.device == "auto" and torch.cuda.is_available() else "cpu" if args.device == "auto" else args.device)
     model, temperature = load_model(device)
     volume, affine = preprocess(args.image)
-    labels, pathology, report = parcellate(model, temperature, volume, device)
-    save(args.out, args.image, labels, pathology, affine, report)
+    labels, pathology, report, table = parcellate(model, temperature, volume, device)
+    save(args.out, args.image, labels, pathology, affine, report, table)
     print(report)
 
 

@@ -1,0 +1,15 @@
+Hierarchical Brain Parcellation
+Code and trained model for "Pathology-Aware Hierarchical Whole-Brain Parcellation with Entropy-based Uncertainty" (MIDL 2027, under review).
+
+The source code is licensed under the Apache License 2.0 (LICENSE). The trained weights are licensed under CC BY-NC-SA 4.0 (LICENSE-WEIGHTS.md).
+
+This software builds on the following Apache-2.0 licensed projects:
+
+- U-Mamba (Ma, Li and Wang, 2024), https://github.com/bowang-lab/U-Mamba
+  The network design (residual encoder with a Mamba bottleneck).
+- nnU-Net (Isensee et al., DKFZ), https://github.com/MIC-DKFZ/nnUNet, and dynamic-network-architectures, https://github.com/MIC-DKFZ/dynamic-network-architectures
+  The residual encoder-decoder building blocks.
+- Mamba / mamba-ssm (Gu and Dao, 2023), https://github.com/state-spaces/mamba
+  The reference selective-scan implementation in hierparc/model.py follows mamba-ssm, with the same parameter names.
+
+Pre- and post-processing use MONAI (Apache-2.0), https://github.com/Project-MONAI/MONAI.

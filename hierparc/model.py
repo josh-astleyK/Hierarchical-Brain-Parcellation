@@ -1,4 +1,8 @@
-"""Hierarchical UMamba: residual encoder, Mamba bottleneck and a decoder with five output heads."""
+"""Hierarchical UMamba: residual encoder, Mamba bottleneck and a decoder with five output heads.
+
+Builds on U-Mamba (Ma, Li and Wang, 2024; Apache-2.0, https://github.com/bowang-lab/U-Mamba) and the residual encoder-decoder blocks of nnU-Net /
+dynamic-network-architectures (DKFZ; Apache-2.0). See NOTICE.
+"""
 import math
 
 import torch

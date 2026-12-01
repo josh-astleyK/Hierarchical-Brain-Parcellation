@@ -115,7 +115,24 @@ def label_entropy(logits_l3, labels, valid, temperature, interior_mm=2.0):
     lab = labels[interior].astype(np.int64)
     count = np.bincount(lab, minlength=N_L3)
     mean = np.bincount(lab, weights=ent[interior], minlength=N_L3) / np.maximum(count, 1)
-    return mean, count > 0
+    return mean, count > 0, count
+
+
+def uncertainty_table(label_mean, present, count):
+    """One row per predicted L3 label: interior mean entropy, the radiologically normal reference (mean, SD), z-score and the uncertain flag (z > 2)."""
+    ref = np.genfromtxt(ROOT / "resources" / "entropy_reference.csv", delimiter=",", names=True)
+    ref = {int(l): (m, s) for l, m, s in zip(ref["label"], ref["mean"], ref["sd"])}
+    with open(ROOT / "resources" / "label_hierarchy.csv", newline="") as f:
+        names = {int(r["label_id"]): (r["label"], r["l2"]) for r in csv.DictReader(f)}
+    rows = []
+    for k in range(1, N_L3):
+        if not present[k]:
+            continue
+        z = (label_mean[k] - ref[k][0]) / ref[k][1] if k in ref else float("nan")
+        rows.append({"label_id": k, "label": names[k][0], "l2_region": names[k][1], "interior_voxels": int(count[k]), "entropy_mean": round(float(label_mean[k]), 6),
+                     "reference_mean": round(float(ref[k][0]), 6) if k in ref else "", "reference_sd": round(float(ref[k][1]), 6) if k in ref else "",
+                     "z": round(float(z), 3) if k in ref else "", "uncertain": int(z > 2) if k in ref else ""})
+    return rows
 
 
 def uncertainty_score(label_mean, present):
@@ -127,18 +144,19 @@ def uncertainty_score(label_mean, present):
 
 
 def parcellate(model, temperature, volume, device, overlap=0.5):
-    """Returns the post-processed label maps (L0-L3), pathology mask and report on the 1 mm RAS grid."""
+    """Returns the post-processed label maps (L0-L3), pathology mask, report and per-label uncertainty table on the 1 mm RAS grid."""
     heads = split_heads(forward(model, volume, device, overlap))
     raw = {k: heads[k].argmax(1)[0].cpu().numpy().astype(np.int32) for k in LEVELS}
     prob = torch.softmax(heads["pathology"], dim=1)[0, 1].cpu().numpy()
     labels = {"l0": largest_component(raw["l0"])}
     labels.update({k: clean_labels(raw[k], dict(HEADS)[k]) for k in LEVELS[1:]})
     pathology = clean_pathology(prob > 0.5, labels["l1"] > 0)
-    mean, present = label_entropy(heads["l3"].cpu(), raw["l3"], labels["l3"] > 0, temperature)
+    mean, present, count = label_entropy(heads["l3"].cpu(), raw["l3"], labels["l3"] > 0, temperature)
     score = uncertainty_score(mean, present)
+    table = uncertainty_table(mean, present, count)
     report = {"pathology_detected": bool(pathology.any()), "pathology_volume_ml": round(float(pathology.sum()) / 1000, 2),
               "uncertainty_score": round(score, 4)}
-    return labels, pathology, report
+    return labels, pathology, report, table
 
 
 def to_input_grid(volume, affine_1mm, shape, affine):
@@ -147,7 +165,7 @@ def to_input_grid(volume, affine_1mm, shape, affine):
     return ndi.affine_transform(volume.astype(np.int16), m[:3, :3], offset=m[:3, 3], output_shape=shape, order=0)
 
 
-def save(out_dir, image_path, labels, pathology, affine_1mm, report):
+def save(out_dir, image_path, labels, pathology, affine_1mm, report, table=None):
     out_dir = Path(out_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
     ref = nib.load(str(image_path))
@@ -157,3 +175,6 @@ def save(out_dir, image_path, labels, pathology, affine_1mm, report):
         arr = to_input_grid(vol, affine_1mm, ref.shape, ref.affine)
         nib.save(nib.Nifti1Image(arr.astype(np.uint8), ref.affine), str(out_dir / f"{name}.nii.gz"))
     json.dump(report, open(out_dir / "report.json", "w"), indent=2)
+    if table:
+        with open(out_dir / "label_uncertainty.csv", "w", newline="") as f:
+            w = csv.DictWriter(f, fieldnames=list(table[0])); w.writeheader(); w.writerows(table)

@@ -59,6 +59,7 @@ The image can be in any orientation and resolution. The outputs are saved on the
 | `L0.nii.gz` ... `L3.nii.gz` | label maps |
 | `pathology.nii.gz` | binary pathology mask |
 | `report.json` | pathology detected, pathology volume (mL), uncertainty score |
+| `label_uncertainty.csv` | one row per predicted L3 label: interior mean entropy, normal reference (mean, SD), z-score and whether the label is flagged as uncertain (z > 2) |
 
 Example `report.json`:
 
@@ -74,7 +75,7 @@ The label hierarchy (which L2, L1 and L0 class each L3 label belongs to) is in `
 
 ## Uncertainty score
 
-For each predicted L3 label, the mean normalised entropy of the model output is compared with the same label in radiologically normal cases (`resources/entropy_reference.csv`). The score is the fraction of predicted labels more than 2 standard deviations above normal. It is higher when the anatomy is more disrupted, for example by a large tumour or resection, and indicates that the labels in that case are less reliable.
+For each predicted L3 label, the mean normalised entropy of the model output is compared with the same label in radiologically normal cases (`resources/entropy_reference.csv`). The score is the fraction of predicted labels more than 2 standard deviations above normal. `label_uncertainty.csv` gives the same comparison for every predicted label, so that individual uncertain labels can be identified. It is higher when the anatomy is more disrupted, for example by a large tumour or resection, and indicates that the labels in that case are less reliable.
 
 ## Intended use
 
@@ -86,4 +87,13 @@ Citation details will be added when the paper is published.
 
 ## Licence
 
-Code and model weights: Apache 2.0. See [LICENSE](LICENSE).
+- **Code:** Apache License 2.0 ([LICENSE](LICENSE)).
+- **Trained model weights** (`models/hierarchical_umamba.pt`) and the uncertainty reference values: **CC BY-NC-SA 4.0**, non-commercial use only ([LICENSE-WEIGHTS.md](LICENSE-WEIGHTS.md)). One of the training datasets, EPISURG, is released under CC BY-NC-SA 4.0.
+
+## Training data
+
+The model was trained on pre-operative T1-weighted MRI from an internal epilepsy cohort (National Hospital for Neurology and Neurosurgery, London; UCL/UCLH REC 20/LO/0966 and the IDEAS database, REC 22/SC/0016), EPISURG (Pérez-García et al., 2020), the UPenn-GBM cohort (Bakas et al., 2022; CC BY 4.0) and the Amsterdam Open MRI Collection (Snoek et al., 2021), with additional SynthSeg-generated images. The internal data are not distributed. See the paper for details.
+
+## Acknowledgements
+
+The network builds on [U-Mamba](https://github.com/bowang-lab/U-Mamba) (Ma, Li and Wang, 2024), [nnU-Net](https://github.com/MIC-DKFZ/nnUNet) and [dynamic-network-architectures](https://github.com/MIC-DKFZ/dynamic-network-architectures) (DKFZ), and [Mamba](https://github.com/state-spaces/mamba) (Gu and Dao, 2023), all Apache-2.0; see [NOTICE](NOTICE). Pre- and post-processing use [MONAI](https://github.com/Project-MONAI/MONAI).
